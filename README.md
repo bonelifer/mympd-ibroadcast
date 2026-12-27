@@ -6,6 +6,8 @@ and albums, or browse recently uploaded, top rated, and most played tracks.
 Play a single random song immediately, or append up to ten distinct random
 songs without interrupting playback.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 Create a named random playlist with up to 100 songs. Choose MPD, iBroadcast,
 or both. Both destinations receive the same tracks in the same order. MPD
 playlists need the bridge running when played. The bridge keeps iBroadcast
